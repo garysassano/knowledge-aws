@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    name: Lint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: biomejs/setup-biome@v2
+        with:
+          version: 2.6.9
+      - name: Biome
+        run: biome check .
+      - name: ShellCheck
+        run: shellcheck scripts/check-links.sh news/update.sh news/check.sh
+      - name: News inbox tables
+        run: news/check.sh

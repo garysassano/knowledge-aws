@@ -1,0 +1,83 @@
+# Declarative AWS announcement filters per topic.
+#
+# A post from garysassano/provider-news matches a topic when:
+#   (any tag in service_tags OR title matches service_title)
+#   AND (title matches topic_title OR text matches topic_body)
+#   AND NOT (title matches title_exclude)
+#
+# Patterns are case-insensitive Oniguruma regexes (compiled by jq).
+
+eventbridge-cross-account:
+  source: aws-whats-new
+  topic_dir: topics/eventbridge-cross-account
+  blog_host_pattern: "^https?://aws\\.amazon\\.com/blogs/"
+  service_tags:
+    - amazon-eventbridge
+    - amazon-cloudwatch-events
+  service_title:
+    - "EventBridge"
+    - "CloudWatch Events"
+  topic_title:
+    - "cross-account"
+    - "cross-region"
+    - "bus-to-bus"
+    - "event bus"
+    - "direct target"
+    - "shared bus"
+    - "global endpoint"
+    - "schema discovery"
+    - "resource.?based polic"
+    - "organization"
+    - "PutPermission"
+  topic_body:
+    - "cross-account"
+    - "cross-region"
+    - "bus-to-bus"
+    - "event-busv2"
+    - "\\beventsv2\\b"
+    - "eventbridgev2"
+    - "Resource Access Manager"
+    - "aws:PrincipalOrgID"
+    - "aws:ResourceOrgID"
+    - "direct.*target.*another.*account"
+    - "target in another AWS account"
+  title_exclude: []
+
+cloudwatch-cross-account:
+  source: aws-whats-new
+  topic_dir: topics/cloudwatch-cross-account
+  blog_host_pattern: "^https?://aws\\.amazon\\.com/blogs/"
+  service_tags:
+    - amazon-cloudwatch
+    - amazon-cloudwatch-logs
+    - aws-observability
+    - amazon-cloudwatch-observability-access-manager
+  service_title:
+    - "CloudWatch"
+    - "Observability Access Manager"
+    - "\\bOAM\\b"
+    - "Database Insights"
+  topic_title:
+    - "cross-account"
+    - "cross-region"
+    - "centraliz"
+    - "CloudWatch Omni"
+    - "Observability Access Manager"
+    - "\\bOAM\\b"
+    - "monitoring account"
+    - "source account"
+    - "account-level subscription"
+    - "organization"
+  topic_body:
+    - "cross-account"
+    - "cross-region"
+    - "centralization rule"
+    - "CreateCentralizationRuleForOrganization"
+    - "observabilityadmin"
+    - "Observability Access Manager"
+    - "CloudWatch Omni"
+    - "CloudWatch-CrossAccountSharingRole"
+    - "AWS::Oam::Sink"
+    - "AWS::Logs::Destination"
+    - "monitoring account"
+  title_exclude: []
