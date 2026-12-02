@@ -81,3 +81,35 @@ cloudwatch-cross-account:
     - "AWS::Logs::Destination"
     - "monitoring account"
   title_exclude: []
+
+otel-adot:
+  source: aws-whats-new
+  topic_dir: topics/otel-adot
+  blog_host_pattern: "^https?://aws\\.amazon\\.com/blogs/"
+  service_tags:
+    - aws-distro-for-opentelemetry
+    - amazon-cloudwatch
+    - aws-x-ray
+    - aws-observability
+    - aws-lambda
+  service_title:
+    - "OpenTelemetry"
+    - "\\bADOT\\b"
+    - "Distro for OpenTelemetry"
+    - "\\bOTLP\\b"
+    - "CloudWatch"
+    - "X-Ray"
+    - "Lambda"
+  topic_title:
+    - "OpenTelemetry"
+    - "\\bADOT\\b"
+    - "Distro for OpenTelemetry"
+    - "\\bOTLP\\b"
+    - "Application Signals"
+  topic_body:
+    - "AWS Distro for OpenTelemetry"
+    - "\\bADOT\\b"
+    - "OpenTelemetry Collector"
+    - "aws-otel-"
+    - "\\bOTLP\\b"
+  title_exclude: []

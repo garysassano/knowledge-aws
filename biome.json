@@ -6,7 +6,8 @@
       "**/*.yaml",
       "**/*.yml",
       "!news/eventbridge-cross-account.md",
-      "!news/cloudwatch-cross-account.md"
+      "!news/cloudwatch-cross-account.md",
+      "!news/otel-adot.md"
     ]
   },
   "formatter": {

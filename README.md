@@ -10,6 +10,7 @@ Maintenance rules for agents are in [AGENTS.md](AGENTS.md).
 | ------------------------- | ------------------------------------------------------------------------------- | ---------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
 | EventBridge Cross-Account | [topics/eventbridge-cross-account/](topics/eventbridge-cross-account/README.md) | [news/eventbridge-cross-account.md](news/eventbridge-cross-account.md) | EB Bus-to-Bus, EB Direct Targets, EB Shared Bus (`eventsv2`), and related cross-account / cross-region options |
 | CloudWatch Cross-Account  | [topics/cloudwatch-cross-account/](topics/cloudwatch-cross-account/README.md)   | [news/cloudwatch-cross-account.md](news/cloudwatch-cross-account.md)   | CW Console (legacy), CW OAM, CW Centralization, CW Omni, and related cross-account / cross-region options      |
+| OpenTelemetry & ADOT      | [topics/otel-adot/](topics/otel-adot/README.md)                                 | [news/otel-adot.md](news/otel-adot.md)                                 | Upstream OpenTelemetry to AWS Distro for OpenTelemetry (ADOT) component mappings and AWS OTel announcements    |
 
 ## How curated notes and announcement inboxes work together
 

@@ -63,7 +63,7 @@ update_topic() {
 
   jq -c --slurpfile cfg "$tmp/filters.json" --arg t "$topic" '
     def norm_url:
-      sub("^http://"; "https://") | sub("/+$"; "");
+      gsub(" "; "%20") | sub("^http://"; "https://") | sub("/+$"; "");
     ($cfg[0][$t]) as $c
     | ($c.service_tags // []) as $stags
     | (if ($c.service_title | length) > 0 then "(" + ($c.service_title | join("|")) + ")" else null end) as $st
@@ -78,9 +78,9 @@ update_topic() {
     | {
         date,
         title,
-        url,
+        url: (.url | gsub(" "; "%20")),
         norm_url: (.url | norm_url),
-        blog: ([.links[]? | select(test($c.blog_host_pattern; "i"))] | first // ""),
+        blog: ([.links[]? | select(test($c.blog_host_pattern; "i"))] | first // "" | gsub(" "; "%20")),
         reasons: (
           (if $m_tt then ["title"] else [] end)
           + (if $m_tb then ["body"] else [] end)

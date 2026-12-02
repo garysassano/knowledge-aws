@@ -4,6 +4,7 @@ Each topic in `topics/` has an automated announcement inbox here, filtered daily
 
 - [EventBridge Cross-Account](eventbridge-cross-account.md)
 - [CloudWatch Cross-Account](cloudwatch-cross-account.md)
+- [OpenTelemetry & ADOT](otel-adot.md)
 
 ## How they stay current
 
