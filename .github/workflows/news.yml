@@ -1,6 +1,6 @@
 name: News
 
-# Filters the raw provider-news archive through news/filters.yaml and adds
+# Filters the raw news-archive repository through news/filters.yaml and adds
 # newly matched AWS announcements to news/<topic>.md.
 on:
   schedule:
@@ -27,14 +27,14 @@ jobs:
 
       - uses: actions/checkout@v7
         with:
-          repository: garysassano/provider-news
-          path: .provider-news
+          repository: garysassano/news-archive
+          path: .news-archive
           fetch-depth: 1
           persist-credentials: false
 
       - name: Update topic inboxes
         run: |
-          news/update.sh all --archive .provider-news | tee "$RUNNER_TEMP/added.tsv"
+          news/update.sh all --archive .news-archive | tee "$RUNNER_TEMP/added.tsv"
           news/check.sh
 
       - name: Commit
@@ -57,7 +57,7 @@ jobs:
 
           if [[ "$count" -eq 0 ]]; then
             headline="docs$scope: sync AWS announcement inbox links"
-            printf 'Updated announcement inbox metadata from provider-news.\n' >"$RUNNER_TEMP/body.txt"
+            printf 'Updated announcement inbox metadata from news-archive.\n' >"$RUNNER_TEMP/body.txt"
           else
             noun="announcements"
             [[ "$count" -eq 1 ]] && noun="announcement"
@@ -111,7 +111,7 @@ jobs:
           }
 
           {
-            echo "Rolling triage tracker for AWS announcements synced daily from \`garysassano/provider-news\` into \`news/\`."
+            echo "Rolling triage tracker for AWS announcements synced daily from \`garysassano/news-archive\` into \`news/\`."
             echo ""
             echo "| Topic | 🆕 Untriaged | 👀 Watching | Inbox |"
             echo "| --- | ---: | ---: | --- |"

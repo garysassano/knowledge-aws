@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Filters raw AWS announcements from the provider-news archive using
+# Filters raw AWS announcements from the news-archive repository using
 # news/filters.yaml and merges matching rows into news/<topic>.md.
 # Posts whose URL is already cited in topics/<topic>/ are inserted as ✅ with a
 # note naming the file that documents them; unseen posts are inserted as 🆕.
@@ -17,7 +17,7 @@ filters_yaml="$dir/filters.yaml"
 target="${1:?usage: update.sh <all|topic> [--archive <dir>] [--explain]}"
 shift
 
-archive="${PROVIDER_NEWS_ARCHIVE:-$root/../provider-news}"
+archive="${NEWS_ARCHIVE:-$root/../news-archive}"
 explain=0
 while [[ $# -gt 0 ]]; do
   case "$1" in
@@ -37,7 +37,7 @@ while [[ $# -gt 0 ]]; do
 done
 
 if [[ ! -d "$archive/data" ]]; then
-  echo "raw archive not found at $archive/data (pass --archive <dir> or set PROVIDER_NEWS_ARCHIVE)" >&2
+  echo "raw archive not found at $archive/data (pass --archive <dir> or set NEWS_ARCHIVE)" >&2
   exit 1
 fi
 
