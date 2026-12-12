@@ -1,6 +1,6 @@
 # Declarative AWS announcement filters per topic.
 #
-# A post from garysassano/provider-news matches a topic when:
+# A post from garysassano/news-archive matches a topic when:
 #   (any tag in service_tags OR title matches service_title)
 #   AND (title matches topic_title OR text matches topic_body)
 #   AND NOT (title matches title_exclude)
