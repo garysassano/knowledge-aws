@@ -22,6 +22,15 @@ jobs:
       - name: Biome
         run: biome check .
       - name: ShellCheck
-        run: shellcheck scripts/check-links.sh news/update.sh news/check.sh
+        run: shellcheck scripts/check-links.sh
+      - name: Check out the inbox scripts
+        uses: actions/checkout@v7
+        with:
+          repository: garysassano/news-archive
+          # Same commit as the inbox call in news.yml.
+          ref: 7771b98824c5b7243957f164ee8b5d9ecba78c3a
+          path: .news-archive
+          sparse-checkout: inbox
+          persist-credentials: false
       - name: News inbox tables
-        run: news/check.sh
+        run: .news-archive/inbox/check.sh --news-dir news

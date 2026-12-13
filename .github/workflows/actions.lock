@@ -9,8 +9,7 @@ workflows:
     '.github/workflows/ci.yml':
         - 'actions/checkout@v7'
         - 'biomejs/setup-biome@v2'
-    '.github/workflows/news.yml':
-        - 'actions/checkout@v7'
+    '.github/workflows/news.yml': []
 dependencies:
     'actions/checkout@v7':
         ref: 'v7'
