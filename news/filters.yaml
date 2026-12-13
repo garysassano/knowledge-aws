@@ -1,23 +1,24 @@
-# Declarative AWS announcement filters per topic.
+# AWS announcement filters, one per topic inbox news/<topic>.md.
 #
 # A post from garysassano/news-archive matches a topic when:
-#   (any tag in service_tags OR title matches service_title)
-#   AND (title matches topic_title OR text matches topic_body)
+#   (any tag in require_tags OR title matches require_title)
+#   AND (title matches title OR text matches body)
 #   AND NOT (title matches title_exclude)
 #
-# Patterns are case-insensitive Oniguruma regexes (compiled by jq).
+# The keys are described in garysassano/news-archive inbox/README.md.
 
 eventbridge-cross-account:
-  source: aws-whats-new
-  topic_dir: topics/eventbridge-cross-account
+  sources:
+    - aws-whats-new
+  docs_dir: topics/eventbridge-cross-account
   blog_host_pattern: "^https?://aws\\.amazon\\.com/blogs/"
-  service_tags:
+  require_tags:
     - amazon-eventbridge
     - amazon-cloudwatch-events
-  service_title:
+  require_title:
     - "EventBridge"
     - "CloudWatch Events"
-  topic_title:
+  title:
     - "cross-account"
     - "cross-region"
     - "bus-to-bus"
@@ -29,7 +30,7 @@ eventbridge-cross-account:
     - "resource.?based polic"
     - "organization"
     - "PutPermission"
-  topic_body:
+  body:
     - "cross-account"
     - "cross-region"
     - "bus-to-bus"
@@ -44,20 +45,21 @@ eventbridge-cross-account:
   title_exclude: []
 
 cloudwatch-cross-account:
-  source: aws-whats-new
-  topic_dir: topics/cloudwatch-cross-account
+  sources:
+    - aws-whats-new
+  docs_dir: topics/cloudwatch-cross-account
   blog_host_pattern: "^https?://aws\\.amazon\\.com/blogs/"
-  service_tags:
+  require_tags:
     - amazon-cloudwatch
     - amazon-cloudwatch-logs
     - aws-observability
     - amazon-cloudwatch-observability-access-manager
-  service_title:
+  require_title:
     - "CloudWatch"
     - "Observability Access Manager"
     - "\\bOAM\\b"
     - "Database Insights"
-  topic_title:
+  title:
     - "cross-account"
     - "cross-region"
     - "centraliz"
@@ -68,7 +70,7 @@ cloudwatch-cross-account:
     - "source account"
     - "account-level subscription"
     - "organization"
-  topic_body:
+  body:
     - "cross-account"
     - "cross-region"
     - "centralization rule"
@@ -83,16 +85,17 @@ cloudwatch-cross-account:
   title_exclude: []
 
 otel-adot:
-  source: aws-whats-new
-  topic_dir: topics/otel-adot
+  sources:
+    - aws-whats-new
+  docs_dir: topics/otel-adot
   blog_host_pattern: "^https?://aws\\.amazon\\.com/blogs/"
-  service_tags:
+  require_tags:
     - aws-distro-for-opentelemetry
     - amazon-cloudwatch
     - aws-x-ray
     - aws-observability
     - aws-lambda
-  service_title:
+  require_title:
     - "OpenTelemetry"
     - "\\bADOT\\b"
     - "Distro for OpenTelemetry"
@@ -100,13 +103,13 @@ otel-adot:
     - "CloudWatch"
     - "X-Ray"
     - "Lambda"
-  topic_title:
+  title:
     - "OpenTelemetry"
     - "\\bADOT\\b"
     - "Distro for OpenTelemetry"
     - "\\bOTLP\\b"
     - "Application Signals"
-  topic_body:
+  body:
     - "AWS Distro for OpenTelemetry"
     - "\\bADOT\\b"
     - "OpenTelemetry Collector"

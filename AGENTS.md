@@ -7,8 +7,7 @@ This repo is a source of truth that AI agents use to choose between overlapping 
 - `README.md`: index of all AWS topics and their announcement inboxes.
 - `topics/<topic>/README.md`: curated decision tables (Approach Matrix, Current Feature Support, When To Use What), AWS Names, the category index, and Related But Not Core.
 - `topics/<topic>/docs/<category>.md`: one file per base model, in this order: one-paragraph summary, `## Timeline`, an optional notice section for non-News sources, then one `## <Name> Indicators` table.
-- `news/<topic>.md`: automated announcement inbox filtered daily from `garysassano/news-archive` via `news/filters.yaml` and `news/update.sh`.
-- `news/check.sh`: validates `news/filters.yaml` and all `news/*.md` tables.
+- `news/<topic>.md`: automated announcement inbox filtered daily from `garysassano/news-archive` through `news/filters.yaml` by the shared inbox workflow; see `news/README.md`.
 - `scripts/check-links.sh`: checks every markdown link in curated docs.
 
 ## Changing facts
@@ -19,12 +18,12 @@ This repo is a source of truth that AI agents use to choose between overlapping 
 - A fact can appear in several tables (Approach Matrix, Current Feature Support, Category Timelines, a docs file). Update all of them together.
 - A new base model gets its own docs file, a matrix column, an AWS Names row, and a Category Timelines row. A feature that depends on an existing model belongs in Related But Not Core.
 - When documenting or ruling out an announcement from `news/<topic>.md`, update its status (`✅`, `👀`, or `➖`) in the same PR.
-- Bump `Last updated` in `topics/<topic>/README.md` and run `scripts/check-links.sh`, `news/check.sh`, and `biome check .` before committing.
+- Bump `Last updated` in `topics/<topic>/README.md` and run `scripts/check-links.sh`, `../news-archive/inbox/check.sh --news-dir news`, and `biome check .` before committing.
 
 ## Adding a new topic
 
 1. Create `topics/<topic>/README.md` and `topics/<topic>/docs/` following the layout above, and add a row to the root `README.md`.
-2. Add an entry for `<topic>` in `news/filters.yaml`, create the header file `news/<topic>.md`, exclude `!news/<topic>.md` in `biome.json`, and run `news/update.sh <topic>` against `../news-archive`.
+2. Add an entry for `<topic>` in `news/filters.yaml`, create the header file `news/<topic>.md`, exclude `!news/<topic>.md` in `biome.json`, and run `../news-archive/inbox/update.sh --news-dir news <topic>`.
 
 ## Style
 
