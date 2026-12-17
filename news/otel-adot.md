@@ -6,6 +6,7 @@ Status: 🆕 not looked at yet, 👀 watching, ⬜ to integrate, ✅ documented,
 
 | Date | Item | Status | AWS News | AWS Blog | Notes |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-16 | Amazon CloudWatch Logs subscription filters now support OpenTelemetry Protocol delivery | 🆕 | [News](https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-logs-otlp-delivery/) |  |  |
 | 2026-11-27 | Amazon CloudWatch announces basic OpenTelemetry enrichment at no additional cost | 🆕 | [News](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-opentelemetry-enrichment/) |  |  |
 | 2026-11-20 | Amazon CloudWatch Observability EKS add-on now supports custom OpenTelemetry and Prometheus telemetry | 🆕 | [News](https://aws.amazon.com/about-aws/whats-new/2026/11/cloudwatch-eks-addon-custom-telemetry/) |  |  |
 | 2026-11-19 | AWS Lambda durable functions now supports OpenTelemetry tracing | 🆕 | [News](https://aws.amazon.com/about-aws/whats-new/2026/11/lambda-durable-otel/) | [Blog](https://aws.amazon.com/blogs/compute/aws-lambda-durable-functions-observability-with-opentelemetry/) |  |
