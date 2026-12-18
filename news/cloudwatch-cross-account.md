@@ -6,6 +6,7 @@ Status: 🆕 not looked at yet, 👀 watching, ⬜ to integrate, ✅ documented,
 
 | Date | Item | Status | AWS News | AWS Blog | Notes |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-17 | Amazon CloudWatch now supports AWS Config configuration items | 🆕 | [News](https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/) |  |  |
 | 2026-12-01 | Amazon CloudWatch Omni now includes agent experiments, agent cost, and SLOs | 🆕 | [News](https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-omni-agent-observability-v2/) |  |  |
 | 2026-11-29 | Amazon CloudWatch now supports profiles (preview) | 🆕 | [News](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-profiles-preview/) |  |  |
 | 2026-11-29 | Observations in Amazon CloudWatch for proactive incident detection (Preview) | 🆕 | [News](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-observations-preview/) |  |  |
