@@ -5,6 +5,9 @@ Each topic in `topics/` has an automated announcement inbox here, filtered daily
 - [EventBridge Cross-Account](eventbridge-cross-account.md)
 - [CloudWatch Cross-Account](cloudwatch-cross-account.md)
 - [OpenTelemetry & ADOT](otel-adot.md)
+- [Bedrock AgentCore Runtime](bedrock-agentcore-runtime.md)
+- [Strands Agents](strands-agents.md)
+- [Model Context Protocol (MCP)](mcp.md)
 
 ## How they stay current
 

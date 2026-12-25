@@ -7,7 +7,10 @@
       "**/*.yml",
       "!news/eventbridge-cross-account.md",
       "!news/cloudwatch-cross-account.md",
-      "!news/otel-adot.md"
+      "!news/otel-adot.md",
+      "!news/bedrock-agentcore-runtime.md",
+      "!news/strands-agents.md",
+      "!news/mcp.md"
     ]
   },
   "formatter": {

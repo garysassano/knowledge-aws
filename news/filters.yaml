@@ -116,3 +116,66 @@ otel-adot:
     - "aws-otel-"
     - "\\bOTLP\\b"
   title_exclude: []
+
+bedrock-agentcore-runtime:
+  sources:
+    - aws-whats-new
+  min_date: "2025-07-01"
+  docs_dir: topics/bedrock-agentcore-runtime
+  blog_host_pattern: "^https?://aws\\.amazon\\.com/blogs/"
+  title:
+    - "AgentCore\\s+runtime"
+    - "Amazon Bedrock AgentCore (now available|is now generally available|now includes|now delivers)"
+  body:
+    - "AgentCore\\s+runtime"
+    - "InvokeAgentRuntime"
+    - "runtimeSessionId"
+    - "Strands Box"
+  title_exclude: []
+
+strands-agents:
+  sources:
+    - aws-whats-new
+    - strands-harness-sdk-releases
+    - strands-box-releases
+    - strands-evals-releases
+    - strands-shell-releases
+    - strands-stash-releases
+  min_date: "2025-05-01"
+  docs_dir: topics/strands-agents
+  tags:
+    - strands-harness-sdk
+    - strands-box
+    - strands-evals
+    - strands-shell
+    - strands-stash
+  title:
+    - "\\bStrands\\b"
+  body:
+    - "Strands Agents"
+    - "Strands Box"
+    - "Strands Shell"
+    - "Strands Stash"
+    - "Strands Evals"
+    - "strandsagents\\.com"
+  title_exclude: []
+
+mcp:
+  sources:
+    - aws-whats-new
+  min_date: "2025-04-01"
+  docs_dir: topics/mcp
+  blog_host_pattern: "^https?://aws\\.amazon\\.com/blogs/"
+  title:
+    - "\\bMCP\\b"
+    - "Model Context Protocol"
+    - "Agent Toolkit for AWS"
+    - "AgentCore Gateway"
+  body:
+    - "\\bMCP\\b"
+    - "Model Context Protocol"
+    - "AgentCore Gateway"
+    - "aws-mcp"
+    - "awslabs/mcp"
+    - "mcp-proxy-for-aws"
+  title_exclude: []
