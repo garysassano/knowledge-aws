@@ -6,6 +6,12 @@ Status: 🆕 not looked at yet, 👀 watching, ⬜ to integrate, ✅ documented,
 
 | Date | Source | Title | Status | Link | Notes |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-31 | strands-shell-releases | v0.9.0 | 🆕 | [Source](https://github.com/strands-agents/shell/releases/tag/v0.9.0) |  |
+| 2026-12-31 | strands-harness-sdk-releases | python/v1.72.0 | 🆕 | [Source](https://github.com/strands-agents/harness-sdk/releases/tag/python/v1.72.0) |  |
+| 2026-12-31 | strands-harness-sdk-releases | harness-typescript/v0.9.0 | 🆕 | [Source](https://github.com/strands-agents/harness-sdk/releases/tag/harness-typescript/v0.9.0) |  |
+| 2026-12-31 | strands-harness-sdk-releases | harness-python/v0.9.0 | 🆕 | [Source](https://github.com/strands-agents/harness-sdk/releases/tag/harness-python/v0.9.0) |  |
+| 2026-12-31 | strands-harness-sdk-releases | harness-cli/v0.7.3 | 🆕 | [Source](https://github.com/strands-agents/harness-sdk/releases/tag/harness-cli/v0.7.3) |  |
+| 2026-12-31 | strands-evals-releases | v1.14.1 | 🆕 | [Source](https://github.com/strands-agents/evals/releases/tag/v1.14.1) |  |
 | 2026-12-23 | strands-harness-sdk-releases | typescript/v1.30.0 | 🆕 | [Source](https://github.com/strands-agents/harness-sdk/releases/tag/typescript/v1.30.0) |  |
 | 2026-12-23 | strands-harness-sdk-releases | python/v1.71.0 | 🆕 | [Source](https://github.com/strands-agents/harness-sdk/releases/tag/python/v1.71.0) |  |
 | 2026-12-23 | strands-harness-sdk-releases | harness-cli/v0.7.2 | 🆕 | [Source](https://github.com/strands-agents/harness-sdk/releases/tag/harness-cli/v0.7.2) |  |
